@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Модели Yamaha</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div id="progress"></div>
+<header><nav><a class="logo" href="index.html">YAMA<b>H</b>A</a>
+<button id="burger" aria-label="Меню">☰</button><button id="theme" aria-label="Сменить тему">◐</button>
+<ul id="menu"><li><a href="index.html">Главная</a></li><li><a href="models.html" class="active">Модели</a></li><li><a href="history.html">История</a></li><li><a href="requests.html">Заявки</a></li><li><a href="index.html#faq">Вопросы</a></li><li><a href="index.html#contact">Подписка</a></li></ul></nav></header>
+<div class="page-head"><div class="wrap"><img src="../icons/engine.svg" alt="" width="56" height="56"><h1>Модельный ряд</h1><p>Пять легенд, с которых удобно начать знакомство с маркой. Нажмите на карточку, чтобы узнать подробности.</p></div></div>
+<section><div class="wrap">
+<div class="filters"><button class="on" data-f="all">Все</button><button data-f="sport">Спорт</button><button data-f="naked">Нейкед</button><button data-f="adv">Эндуро</button><button data-f="retro">Ретро</button></div>
+<div class="grid">
+<div class="card" tabindex="0" data-cat="sport" data-name="YZF-R1" data-info="R4 с кроссплейн-коленвалом · 998 см³ · ≈ 200 л. с. Электроника и аэродинамика из MotoGP."><div class="pic"><img src="../images/yzf-r1.svg" alt="YZF-R1" loading="lazy"></div><div class="b"><span class="tag">Суперспорт</span><h3>Флагман трека</h3><p>Литровый рядный «четвёрка» с кроссплейн-коленвалом и технологиями, пришедшими из MotoGP.</p></div></div>
+<div class="card" tabindex="0" data-cat="naked" data-name="MT-09" data-info="R3 · 890 см³ · ≈ 119 л. с. Острая реакция на газ и агрессивный дизайн."><div class="pic"><img src="../images/mt-09.svg" alt="MT-09" loading="lazy"></div><div class="b"><span class="tag">Нейкед</span><h3>Тёмная сторона Японии</h3><p>Тяговитый трёхцилиндровый мотор и дерзкий дизайн. Любимец городских улиц.</p></div></div>
+<div class="card" tabindex="0" data-cat="adv" data-name="Ténéré 700" data-info="R2 · 689 см³ · ≈ 73 л. с. Длинноходная подвеска и большой запас хода."><div class="pic"><img src="../images/tenere-700.svg" alt="Ténéré 700" loading="lazy"></div><div class="b"><span class="tag">Эндуро-турист</span><h3>Туда, где кончается асфальт</h3><p>Лёгкий, простой и надёжный твин для дальних путешествий и бездорожья.</p></div></div>
+<div class="card" tabindex="0" data-cat="retro" data-name="XSR900" data-info="R3 · 890 см³ · ≈ 119 л. с. Ретро-стиль на современной платформе MT-09."><div class="pic"><img src="../images/xsr900.svg" alt="XSR900" loading="lazy"></div><div class="b"><span class="tag">Неоклассика</span><h3>Ретро с современным сердцем</h3><p>Стиль 80-х, цифровые электронные помощники и бодрый трёхцилиндровый мотор.</p></div></div>
+<div class="card" tabindex="0" data-cat="sport" data-name="YZF-R7" data-info="R2 · 689 см³ · ≈ 73 л. с. Посадка и характер R-серии, но дружелюбный мотор."><div class="pic"><img src="../images/yzf-r7.svg" alt="YZF-R7" loading="lazy"></div><div class="b"><span class="tag">Спорт-середняк</span><h3>Трековый характер без перебора</h3><p>Доступный по мощности и цене спортбайк: идеален, чтобы вырасти в езде.</p></div></div>
+</div></div></section>
+<section id="specs" style="background:var(--surface)"><div class="wrap">
+<h2>Характеристики</h2><p class="sub">Сравнение моделей в двух словах.</p>
+<div class="scroll"><table>
+<tr><th>Модель</th><th>Двигатель</th><th>Объём</th><th>Мощность</th><th>Класс</th></tr>
+<tr><td>YZF-R1</td><td>R4, кроссплейн</td><td>998 см³</td><td>≈ 200 л. с.</td><td>Суперспорт</td></tr>
+<tr><td>MT-09</td><td>R3</td><td>890 см³</td><td>≈ 119 л. с.</td><td>Нейкед</td></tr>
+<tr><td>Ténéré 700</td><td>R2</td><td>689 см³</td><td>≈ 73 л. с.</td><td>Эндуро-турист</td></tr>
+<tr><td>XSR900</td><td>R3</td><td>890 см³</td><td>≈ 119 л. с.</td><td>Неоклассика</td></tr>
+<tr><td>YZF-R7</td><td>R2</td><td>689 см³</td><td>≈ 73 л. с.</td><td>Спорт</td></tr>
+</table></div>
+<p class="note">Данные округлены и могут отличаться в зависимости от модельного года и рынка.</p></div></section>
+<div id="modal" hidden><div class="box"><button id="close" aria-label="Закрыть">×</button><h3 id="mt"></h3><p id="mi"></p><a class="btn2 mreq" id="mreq" href="requests.html">Оставить заявку</a></div></div>
+<button id="top-btn" aria-label="Наверх">↑</button>
+<footer>Неофициальный фан-сайт. Yamaha — торговая марка Yamaha Motor Co., Ltd.</footer>
+<script src="../js/script.js"></script>
+</body>
+</html>

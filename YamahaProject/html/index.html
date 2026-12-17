@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Yamaha — мотоциклы, которые заводят</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div id="progress"></div>
+<header><nav><a class="logo" href="index.html">YAMA<b>H</b>A</a>
+<button id="burger" aria-label="Меню">☰</button><button id="theme" aria-label="Сменить тему">◐</button>
+<ul id="menu"><li><a href="index.html" class="active">Главная</a></li><li><a href="models.html">Модели</a></li><li><a href="history.html">История</a></li><li><a href="requests.html">Заявки</a></li><li><a href="index.html#faq">Вопросы</a></li><li><a href="index.html#contact">Подписка</a></li></ul></nav></header>
+<div class="hero" id="top"><div class="mark" aria-hidden="true">YAMAHA</div><div class="wrap">
+<span class="eyebrow">Since 1955 · Hamamatsu, Japan</span>
+<h1>Revs your heart.</h1>
+<p>Мотоциклы Yamaha: от кроссплейн-спортбайков до приключенческих эндуро. Японская инженерия, у которой есть характер.</p>
+<a class="btn" href="models.html">Смотреть модели</a> <a class="btn ghost" href="requests.html">Оставить заявку</a>
+<div class="stats"><div><b>1955</b><span>год основания</span></div><div><b>70+</b><span>лет истории</span></div><div><b>5</b><span>легендарных моделей</span></div><div><b>200</b><span>л. с. у флагмана R1</span></div></div>
+</div></div>
+
+<section><div class="wrap"><h2>Разделы сайта</h2><p class="sub">Выберите, с чего начать.</p>
+<div class="tiles">
+<a class="tile" href="models.html"><img src="../icons/engine.svg" alt="" width="48" height="48"><h3>Модели</h3><p>Спорт, нейкеды, эндуро и ретро: фильтры, описания и таблица характеристик.</p><span>Перейти →</span></a>
+<a class="tile" href="history.html"><img src="../icons/calendar.svg" alt="" width="48" height="48"><h3>История</h3><p>Ключевые вехи марки с 1955 года до наших дней.</p><span>Перейти →</span></a>
+<a class="tile" href="requests.html"><img src="../icons/form.svg" alt="" width="48" height="48"><h3>Заявки</h3><p>Запишитесь на тест-драйв или консультацию. Заявки можно изменить и удалить.</p><span>Оставить заявку →</span></a>
+</div></div></section>
+
+<div class="quote"><section><div class="wrap">Три камертона. Одна страсть. <span>Kando</span> — «трепет души».</div></section></div>
+
+<section id="faq"><div class="wrap">
+<h2>Частые вопросы</h2><p class="sub">Коротко о том, что спрашивают чаще всего.</p>
+<details><summary>Что такое кроссплейн?</summary><p>Конструкция коленвала с интервалом 90°, которая даёт ровную тягу и «гоночный» звук.</p></details>
+<details><summary>Какой Yamaha выбрать новичку?</summary><p>Обычно советуют модели среднего класса, например YZF-R7 или MT-07: мощности хватает, а управление простое.</p></details>
+<details><summary>Чем MT отличается от YZF-R?</summary><p>MT — нейкед без обтекателей, прямая посадка. YZF-R — полностью обтекаемый спортбайк.</p></details>
+</div></section>
+
+<section id="contact" style="background:var(--surface)"><div class="wrap">
+<h2>Новости Yamaha</h2><p class="sub">Оставьте e-mail, чтобы узнавать о новых моделях.</p>
+<form id="sub" novalidate><input id="email" type="email" placeholder="Ваш e-mail" aria-label="E-mail" required><button class="btn2" type="submit">Подписаться</button></form>
+<p id="msg" role="status"></p></div></section>
+<div id="modal" hidden><div class="box"><button id="close" aria-label="Закрыть">×</button><h3 id="mt"></h3><p id="mi"></p><a class="btn2 mreq" id="mreq" href="requests.html">Оставить заявку</a></div></div>
+<button id="top-btn" aria-label="Наверх">↑</button>
+<footer>Неофициальный фан-сайт. Yamaha — торговая марка Yamaha Motor Co., Ltd.</footer>
+<script src="../js/script.js"></script>
+</body>
+</html>
