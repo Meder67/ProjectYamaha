@@ -20,7 +20,12 @@ def clean(d):
     g = lambda k, n: str(d.get(k, "")).strip()[:n]
     name, phone = g("name", 80), g("phone", 30)
     if len(name) < 2: raise ValueError("Введите имя (от 2 символов).")
-    if len(re.sub(r"\D", "", phone)) < 6: raise ValueError("Введите корректный телефон.")
+    if len(name) > 40: raise ValueError("Имя слишком длинное (максимум 40 символов).")
+    if not re.fullmatch(r"[^\W\d_]+(?:[ '\-][^\W\d_]+)*", name):
+        raise ValueError("Имя может содержать только буквы, пробел и дефис.")
+    if not re.fullmatch(r"\+?[\d\s()\-]+", phone) or not 9 <= len(re.sub(r"\D", "", phone)) <= 15:
+        raise ValueError("Введите корректный телефон (от 9 до 15 цифр).")
+    if len(str(d.get("comment", "")).strip()) > 500: raise ValueError("Комментарий не длиннее 500 символов.")
     return {"name": name, "phone": phone, "model": g("model", 40), "topic": g("topic", 40), "comment": g("comment", 500)}
 
 class Handler(SimpleHTTPRequestHandler):

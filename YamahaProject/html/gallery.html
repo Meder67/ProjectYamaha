@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Галерея — Yamaha</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div id="progress"></div>
+<header><nav><a class="logo" href="index.html">YAMA<b>H</b>A</a>
+<button id="burger" aria-label="Меню">☰</button><button id="theme" aria-label="Сменить тему">◐</button>
+<ul id="menu"><li><a href="index.html">Главная</a></li><li><a href="models.html">Модели</a></li><li><a href="gallery.html" class="active">Галерея</a></li><li><a href="history.html">История</a></li><li><a href="index.html#tech">Технологии</a></li><li><a href="requests.html">Заявки</a></li><li><a href="index.html#faq">Вопросы</a></li><li><a href="index.html#contact">Подписка</a></li></ul></nav></header>
+<div class="page-head"><div class="wrap"><img src="../icons/favicon.svg" alt="" width="56" height="56"><h1>Галерея</h1><p>Фотографии мотоциклов Yamaha. Выберите модель и нажмите на снимок, чтобы открыть его крупно.</p></div></div>
+<section><div class="wrap">
+<div class="gfilters" id="gfilters" role="group" aria-label="Фильтр по моделям"></div>
+<p class="note" id="gcount" role="status"></p>
+<div class="ggrid" id="ggrid"></div>
+<p class="empty" id="gempty" hidden>Фотографий пока нет. Положите файлы в папку images/gallery и запустите make_gallery.py.</p>
+</div></section>
+
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
+<button class="lb-btn lb-close" id="lb-close" aria-label="Закрыть">×</button>
+<button class="lb-btn lb-prev" id="lb-prev" aria-label="Предыдущее фото">‹</button>
+<figure><img id="lb-img" alt=""><figcaption><span id="lb-model"></span><span id="lb-count"></span></figcaption></figure>
+<button class="lb-btn lb-next" id="lb-next" aria-label="Следующее фото">›</button>
+</div>
+
+<button id="top-btn" aria-label="Наверх">↑</button>
+<footer>Неофициальный фан-сайт. Yamaha — торговая марка Yamaha Motor Co., Ltd.</footer>
+<script src="../js/script.js"></script>
+<script src="../js/photos.js"></script>
+<script src="../js/gallery.js"></script>
+</body>
+</html>
